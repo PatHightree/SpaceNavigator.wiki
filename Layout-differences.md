@@ -9,6 +9,8 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Universal Receiver (SpaceNavigator Wireless) | 0xC652 | 1 | XZ | 1 | XZ | @ThomasRiml +1 |
 
+Note: Not all listed devices are supported via this repository.
+
 # Universal Receiver
 Universal Receiver can be used for different device models.
 Open questions:
