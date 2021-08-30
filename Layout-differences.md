@@ -5,7 +5,7 @@
 | SpaceNavigator Compact | 0xC635 | 1 | XZ | 2 | XZ | @krisrok @PatHightree |
 | SpaceNavigator Wireless (wired/wireless?) | 0x???? | 1 | XZ | 1 | | @JiapengChi |
 | SpaceNavigator Wireless (wired) | 0xC62E | 1 | XZ | 1 | XZ | @ThomasRiml +1 |
-| SpaceNavigator Enterprise (wired) | 0xC633 | 1 | XZ | 1 | | @JiapengChi |
+| SpaceNavigator Enterprise (wired) | 0xC633 | 1 | XZ | 1 | XZ | @JiapengChi |
 | --- | --- | --- | --- | --- | --- | --- |
 | Universal Receiver (SpaceNavigator Wireless) | 0xC652 | 1 | XZ | 1 | XZ | @ThomasRiml +1 |
 
